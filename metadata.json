@@ -1,0 +1,6 @@
+{
+  "name": "Uyghur Lexicon",
+  "description": "Offline Old Uyghur scholarly dictionary (Old Uyghur – German – Turkish) based on Jens Wilkens (2021), Handwörterbuch des Altuigurischen (CC BY-SA 4.0), with Persian and Turkish UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

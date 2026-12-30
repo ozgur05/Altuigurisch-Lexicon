@@ -1,0 +1,716 @@
+[
+  {
+    "abbr": "Abl.",
+    "expansion": "Ablativ",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "adv.",
+    "expansion": "adverbiell",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Akk.",
+    "expansion": "Akkusativ",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Alt.",
+    "expansion": "Altaitürkisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Altuig.",
+    "expansion": "Altuigurisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Äqu.",
+    "expansion": "Äquativ",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Arab.",
+    "expansion": "Arabisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "arch.",
+    "expansion": "archaisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Atü.",
+    "expansion": "Alttürkisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Baktr.",
+    "expansion": "Baktrisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Bed.",
+    "expansion": "Bedeutung",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Bez.",
+    "expansion": "Bezeichnung",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "BHS",
+    "expansion": "buddhistisches hybrides Sanskrit",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "bk.",
+    "expansion": "bakınız",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "(br)",
+    "expansion": "Brāhmī, in Brāhmī-Schrift",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "bzw.",
+    "expansion": "beziehungsweise",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "(c)",
+    "expansion": "christlich",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Čag.",
+    "expansion": "Čagataisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Cas. indef.",
+    "expansion": "Casus indefinitus",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "chin., Chin.",
+    "expansion": "chinesisch, Chinesisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Çin.",
+    "expansion": "Çince",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "CSogd.",
+    "expansion": "Christlich-Sogdisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Dat.",
+    "expansion": "Dativ",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "d. h.",
+    "expansion": "das heißt",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Dir.",
+    "expansion": "Direktiv",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "DLT",
+    "expansion": "Dīwān luġāt at-Turk",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "emend.",
+    "expansion": "emendiere",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "enkl.",
+    "expansion": "enklitisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "erst.",
+    "expansion": "erstarrt",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "etw.",
+    "expansion": "etwas",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "etym., Etym.",
+    "expansion": "etymologisch, Etymologie",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "fem.",
+    "expansion": "femininum",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Gen.",
+    "expansion": "Genitiv",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Ggs.",
+    "expansion": "Gegensatz",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Gr.",
+    "expansion": "Griechisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "(H)",
+    "expansion": "Hristiyan",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Hebr.",
+    "expansion": "Hebräisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "hybr.",
+    "expansion": "hybrid",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Hz.",
+    "expansion": "Hazreti",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "idg.",
+    "expansion": "indogermanisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Instr.",
+    "expansion": "Instrumental",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "intr.",
+    "expansion": "intransitiv",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Jak.",
+    "expansion": "Jakutisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Jh.",
+    "expansion": "Jahrhundert",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "j-d",
+    "expansion": "jemand",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "j-m",
+    "expansion": "jemandem",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "j-n",
+    "expansion": "jemanden",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "j-s",
+    "expansion": "jemandes",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Khotansak.",
+    "expansion": "Khotansakisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Kond.",
+    "expansion": "Konditional",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "krş.",
+    "expansion": "karşılaştırınız",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Lat.",
+    "expansion": "Lateinisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Lok.",
+    "expansion": "Lokativ",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "(m)",
+    "expansion": "manichäisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "man., Man.",
+    "expansion": "manichäisch, Manichäismus",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "manS",
+    "expansion": "manichäische Schrift",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "männl.",
+    "expansion": "männlich",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "med.",
+    "expansion": "medizinisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Mittelind.",
+    "expansion": "Mittelindisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Mitteliran.",
+    "expansion": "Mitteliranisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "MMo.",
+    "expansion": "Mittelmongolisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Mo.",
+    "expansion": "Mongolisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "MÖ",
+    "expansion": "milattan önce",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "MP",
+    "expansion": "Mittelpersisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Ms.",
+    "expansion": "Manuskript",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "MS",
+    "expansion": "milattan sonra",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "MSogd.",
+    "expansion": "Manichäisch-Sogdisch",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "n. Chr.",
+    "expansion": "nach Christus",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "n. loc.",
+    "expansion": "nomen loci (Ortsname; auch bei Flüssen)",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "n. pr.",
+    "expansion": "nomen proprium (Eigenname)",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Neg.",
+    "expansion": "Negation",
+    "roman_page": "VII",
+    "pdf_page": 13
+  },
+  {
+    "abbr": "Neupers.",
+    "expansion": "Neupersisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Nom.",
+    "expansion": "Nominativ",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "o. ä.",
+    "expansion": "oder ähnlich",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Obl.",
+    "expansion": "Obliquus",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "onom.",
+    "expansion": "onomatopoetisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "ör.",
+    "expansion": "örneğin",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "(p)",
+    "expansion": "ʾPhags pa (Schrift)",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Part.",
+    "expansion": "Partikel",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Parth.",
+    "expansion": "Parthisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Pers.",
+    "expansion": "Person",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Pl.",
+    "expansion": "Plural",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Poss.",
+    "expansion": "Possessivsuffix",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Postp.",
+    "expansion": "Postposition",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "PrototochA",
+    "expansion": "Prototocharisch A",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "(r)",
+    "expansion": "Runenschrift",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "reg.",
+    "expansion": "regierte",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "relig.",
+    "expansion": "religiös",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "s.",
+    "expansion": "siehe",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "scil.",
+    "expansion": "scilicet",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Sg.",
+    "expansion": "Singular",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Skt.",
+    "expansion": "Sanskrit",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Sogd.",
+    "expansion": "Sogdisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "sogdS",
+    "expansion": "sogdische Schrift",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Syr.",
+    "expansion": "Syrisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "syrS",
+    "expansion": "(nur) syrische Schrift",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Tang.",
+    "expansion": "Tangutisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "(tib)",
+    "expansion": "tibetische Schrift",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "tib., Tib.",
+    "expansion": "tibetisch, Tibetisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Toch",
+    "expansion": "Tocharisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "TochA",
+    "expansion": "Tocharisch A",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "TochB",
+    "expansion": "Tocharisch B",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "tr.",
+    "expansion": "transitiv",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Ttü.",
+    "expansion": "Türkeitürkisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Tumšuksak.",
+    "expansion": "Tumšuksakisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Tuw.",
+    "expansion": "Tuwinisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Türk.",
+    "expansion": "Türkisch (keine genaue Sprachbestimmung möglich)",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "übertr.",
+    "expansion": "übertragen, übertragene Bedeutung",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "uig., Uig.",
+    "expansion": "uigurisch, Uigurisch",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "usw.",
+    "expansion": "und so weiter",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "v. b.",
+    "expansion": "veya benzeri",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "v. Chr.",
+    "expansion": "vor Christus",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Var.",
+    "expansion": "Variante(n)",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "vgl.",
+    "expansion": "vergleiche",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "Vol.",
+    "expansion": "Voluntativ",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "vs.",
+    "expansion": "ve saire",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "wörtl.",
+    "expansion": "wörtlich",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "yy.",
+    "expansion": "yüzyıl",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "abbr": "z. B.",
+    "expansion": "zum Beispiel",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "entries": 49592,
+  "senses": 45796,
+  "variants": 1285,
+  "references": 13936,
+  "source_spans": 49863,
+  "search_keys": 194255,
+  "reverse_fts_rows": 99229,
+  "abbreviations": 119,
+  "symbols": 14,
+  "db_bytes": 73424896,
+  "db_sha256": "c350b93ad1f1d33b9b099c36a953b186863cbe5b23f0bc1aa845d18b4a51d2bc",
+  "asset_compressed_file": "old_uyghur_dict.db.bin",
+  "asset_compressed_bytes": 24179843,
+  "asset_compressed_sha256": "9880dd69c7634b2debb14c83d109d28ec558418e4895a7637a0cd6be9c353016"
+}

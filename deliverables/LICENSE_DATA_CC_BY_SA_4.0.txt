@@ -1,0 +1,43 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Human-readable deed: https://creativecommons.org/licenses/by-sa/4.0/
+
+Applies to the adapted dictionary dataset derived from:
+  Jens Wilkens (2021), Handwörterbuch des Altuigurischen.
+  Altuigurisch – Deutsch – Türkisch / Eski Uygurcanın El Sözlüğü.
+  Eski Uygurca – Almanca – Türkçe.
+  Edited by Akademie der Wissenschaften zu Göttingen.
+  Universitätsverlag Göttingen, 2021. ISBN 978-3-86395-481-9.
+  DOI: https://doi.org/10.17875/gup2021-1590
+  Copyright © 2021 Universitätsverlag Göttingen.
+
+Covered files in this distribution:
+  - deliverables/old_uyghur_dict.db
+  - deliverables/dictionary_entries.jsonl
+  - deliverables/page_map.json
+  - deliverables/source_metadata.json
+  - deliverables/review_queue.csv
+  - app/src/main/assets/old_uyghur_dict.db.bin (gzip-compressed old_uyghur_dict.db)
+
+Summary of Terms (not a substitute for the full legal code):
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format for any
+    purpose, even commercially.
+  - Adapt — remix, transform, and build upon the material for any purpose, even
+    commercially.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit (author Jens Wilkens, editor
+    Akademie der Wissenschaften zu Göttingen, publisher & copyright holder
+    Universitätsverlag Göttingen, DOI https://doi.org/10.17875/gup2021-1590),
+    provide a link to the license, and indicate if changes were made. You may
+    do so in any reasonable manner, but not in any way that suggests the
+    licensor endorses you or your use.
+  - ShareAlike — If you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license as the original
+    (CC BY-SA 4.0).
+  - No additional restrictions — You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license
+    permits.

@@ -1,0 +1,109 @@
+sample_no,entry_id,stratum,printed_page,printed_page_end,pdf_page,entry_type,display_form,parent_form,senses_count,refs_count,fields_checked,automated_check,visual_comparison,human_scholarly_review,correction_applied
+1,ou_m_a0c3d099811c,start_p1_10,1,1,17,main,¹a,,2,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+2,ou_m_a7a016f5df6a,start_p1_10,1,1,17,main,²a,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+3,ou_m_ebbd9ce8a335,start_p1_10,1,1,17,main,³a,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+4,ou_m_3237b4c9f8c9,start_p1_10,1,1,17,main,⁴a,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+5,ou_m_71e317b094da,start_p1_10,1,1,17,redirect_main,a-,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+6,ou_s_b5a768375f6b,start_p1_10,1,1,17,subentry,a bašlaglıg,³a,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+7,ou_m_f8db45c1a47d,start_p1_10,2,3,18,main,¹ač,,4,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+8,ou_s_7c3ccad9a1e0,start_p1_10,8,8,24,subentry,adıl taŋısok,adıl,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+9,ou_m_7ce16032486a,start_p1_10,4,5,20,main,¹ačın-,,3,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+10,ou_s_29db5a3e6357,start_p1_10,9,9,25,subentry,adın kiši köŋülin bilmäk ädräm,¹adın,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+11,ou_m_1086d7824bf1,start_p1_10,6,6,22,main,⁴adak,,1,2,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+12,ou_m_e5ef16fe3517,start_p1_10,6,6,22,main,²ad-,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+13,ou_s_24b880b78241,start_p1_10,3,3,19,subentry,ača yada b(ä)kiz b(ä)lgülüg ačok adırtlıg,ača,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+14,ou_s_13cde7bb695c,start_p1_10,3,3,19,subentry,ač- b(ä)lgürt-,¹ač-,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+15,ou_s_c9926b7bf7f9,start_p1_10,9,9,25,subentry,adın yertinčükä bar-,¹adın,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+16,ou_m_1e4bf05aa59d,iki_cluster,298,298,314,main,¹iki,,1,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+17,ou_s_b592d671288a,iki_cluster,300,300,316,subentry,iki y(e)g(i)rmi bölök nom,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+18,ou_s_9599c611f132,iki_cluster,300,300,316,subentry,iki y(e)g(i)rmi,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+19,ou_s_b4b6087bab9e,iki_cluster,301,301,317,subentry,ikiläyü sözlämiš bölök,ikiläyü,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+20,ou_m_20fd2e64facc,iki_cluster,298,298,314,redirect_main,ikägün,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+21,ou_s_094d56329dfb,iki_cluster,300,300,316,subentry,iki y(e)g(i)rmi bölök sav,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+22,ou_s_0fe8d364cc19,iki_cluster,300,300,316,subentry,iki y(e)g(i)rmi törlüg asanvar atl(ı)g tsui ayag kılınč,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+23,ou_s_99dee563aca0,iki_cluster,301,301,317,subentry,ikidin tüp,ikidin,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+24,ou_s_2fb30284bf1d,iki_cluster,298,298,314,subentry,iki adaklıglarda yeg(i),¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+25,ou_s_c98d2b4ef302,iki_cluster,299,299,315,subentry,iki törlüg bolmak,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+26,ou_s_bc267844f9c5,iki_cluster,299,299,315,subentry,iki öŋlüg ätöz,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+27,ou_s_27e556a34c07,iki_cluster,299,299,315,subentry,iki törlüg akıglıg tıltaglar,¹iki,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+28,ou_m_979aad0e331f,cross_page,866,867,882,main,yarašı,,3,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+29,ou_m_c7f87d916d5c,cross_page,69,70,85,main,[ar]ya-aštaŋomarg,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+30,ou_m_ef32cc0cff91,cross_page,234,235,250,main,čitan,,2,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+31,ou_m_64785a0c9d89,cross_page,238,239,254,main,Čoski İrgamsan,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+32,ou_s_f32d9f498007,cross_page,48,49,64,subentry,ančak(ı)yalıgsız orontakı,ančak(ı)yalıgsız,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+33,ou_s_66f8efd9a34e,cross_page,93,94,109,subentry,azlandur- yapšındur-,azlantur-,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+34,ou_s_7a15d0f86a54,cross_page,494,495,510,subentry,nom ašlıg,¹nom,1,2,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+35,ou_s_0ce8e556d951,cross_page,842,843,858,subentry,v(a)žir bilgä par(a)mit,¹v(a)žir,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+36,ou_s_848c952165da,cross_page,113,114,129,subentry,ärdinilig ay t(ä)ŋri täg bilgä biliglig yaruk üzä etilmiš yaratılmıš ärksindäčilärniŋ hanı ünlüg,¹ärdinilig,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+37,ou_m_b218f62a6849,cross_page,311,312,327,main,isimäk,,2,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+38,ou_m_770953a8e385,cross_page,791,792,807,main,¹ulug,,16,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+39,ou_s_bdc2aefd40c4,cross_page,471,472,487,subentry,m(ä)n mäniŋlig küvänčlig y(a)vlak köŋül,¹m(ä)n,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+40,ou_m_0ad0973b70a7,cross_page,566,567,582,main,račašastr,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+41,ou_m_e29e423e410c,cross_page,648,649,664,main,šep-če-faplun,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+42,ou_m_20b96b9a7c8f,cross_page,678,679,694,main,Tarmaširin,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+43,ou_m_0578ab2a7f45,cross_page,111,112,127,main,¹ärdäm,,7,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+44,ou_m_d33c5a570ba4,non_latin_etymon,331,331,347,main,¹kap,,7,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+45,ou_m_bbf83ef4141c,non_latin_etymon,371,371,387,main,²kın,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+46,ou_m_9a30598b8776,non_latin_etymon,648,648,664,main,Šeŋtsüen,,2,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+47,ou_m_dbe5c6dfbc46,non_latin_etymon,637,637,653,main,süŋ-gok,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+48,ou_m_6e552c0d4cac,non_latin_etymon,650,650,666,main,Šilai,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+49,ou_m_895bfa8ff586,non_latin_etymon,268,268,284,main,²Fapši,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+50,ou_m_02ffb3c32481,non_latin_etymon,888,888,904,main,*yenčiu,,1,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+51,ou_m_a38e1fbda954,non_latin_etymon,684,684,700,main,tau-süen,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+52,ou_m_add287482aba,non_latin_etymon,337,337,353,main,Karımdu,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+53,ou_m_a881d5e76354,non_latin_etymon,648,648,664,main,Šeŋtsun,,2,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+54,ou_m_19ad7ae24d6d,non_latin_etymon,652,652,668,main,šingeu hode,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+55,ou_m_c727ce1db12c,non_latin_etymon,442,442,458,main,kün-tek,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+56,ou_m_140dfd73f03f,non_latin_etymon,270,270,286,main,¹gai,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+57,ou_m_617b24aa3da0,non_latin_etymon,438,438,454,main,küisuk,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+58,ou_m_684bacf33d7a,non_latin_etymon,46,46,62,main,¹an,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+59,ou_s_133316f6f2fe,middle_stratified,125,125,141,subentry,äšidmäk bitimäk bititmäk,äšidmäk,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+60,ou_s_62018b6dae18,middle_stratified,754,754,770,subentry,tugmak ölmäklig tor tuzak,tugmaklıg,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+61,ou_m_bf09bf8c6c06,middle_stratified,381,381,397,redirect_main,kimeči,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+62,ou_s_fc2408f951ff,middle_stratified,341,341,357,subentry,kaš čäčäklig ordo,³kaš,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+63,ou_s_7352dcfd12bb,middle_stratified,312,312,328,subentry,isindilig küp,isindilig,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+64,ou_m_28aaa23269c5,middle_stratified,401,401,417,main,⁷kök,,1,2,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+65,ou_m_d6ac35e6815a,middle_stratified,589,589,605,redirect_main,satag,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+66,ou_s_d007b400d350,middle_stratified,619,619,635,subentry,sol elig,sol,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+67,ou_s_2a4b6c92f2a4,middle_stratified,813,813,829,subentry,ušik fuu,¹užik,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+68,ou_m_e591b7681937,middle_stratified,548,548,564,main,özümsin-,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+69,ou_m_72644c645048,middle_stratified,417,417,433,redirect_main,kua,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+70,ou_m_722d17afa74f,middle_stratified,168,168,184,main,bıšıg,,7,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+71,ou_m_957f85522f38,middle_stratified,433,433,449,main,kuurlag,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+72,ou_m_0227e36e2196,middle_stratified,196,196,212,redirect_main,Buitso,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+73,ou_s_18dc8867040d,middle_stratified,207,207,223,subentry,buyan almak,¹buyan,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+74,ou_m_46382972dbdd,middle_stratified,317,317,333,main,¹kaču,,2,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+75,ou_s_b74631051241,middle_stratified,819,819,835,subentry,üd bašlagı,¹üd,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+76,ou_m_d4fea4505ade,middle_stratified,649,649,665,main,²šı,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+77,ou_s_a8e7a41316d3,middle_stratified,371,371,387,subentry,kılınčlıg kkir tapča,kılınčlıg,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+78,ou_m_4ec7854bf7ec,middle_stratified,810,810,826,main,uyad-,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+79,ou_s_f78428d46f4e,middle_stratified,273,273,289,subentry,gentsuŋ fapši,gentsuŋ,0,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+80,ou_m_989ae8ce21ae,middle_stratified,622,622,638,main,sögül,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+81,ou_m_db6b98935c1c,middle_stratified,584,584,600,main,Saŋun İtačuk,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+82,ou_m_0c488ed04ae6,middle_stratified,427,427,443,redirect_main,kuruldurmaklıg,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+83,ou_m_d42456e4861a,middle_stratified,631,631,647,main,Sunit,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+84,ou_m_5a631e8ebab0,middle_stratified,320,320,336,main,kak(a)ntau,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+85,ou_m_7658e3043fcc,middle_stratified,620,620,636,main,solal-,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+86,ou_m_ab3d17e5ca9e,middle_stratified,269,269,285,main,frešti,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+87,ou_m_25dbece1ab1e,middle_stratified,679,679,695,main,tarmut,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+88,ou_m_1ffc164e2482,middle_stratified,444,444,460,main,Kürlädä,,1,2,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+89,ou_m_ed8d33c7d743,end_p920_929,929,929,945,redirect_main,žüŋim,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+90,ou_m_b4158d1b2aa0,end_p920_929,929,929,945,main,žünkim,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+91,ou_s_ef9c6b0fbca4,end_p920_929,929,929,945,subentry,šunkim ton,žünkim,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+92,ou_s_a475465dba24,end_p920_929,929,929,945,subentry,zmuhtug roč,zmuhtug,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+93,ou_m_c1866f9d2962,end_p920_929,929,929,945,main,žilu,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+94,ou_m_41c109cbf3d9,end_p920_929,921,921,937,main,yurt,,4,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+95,ou_s_45d21969bd51,end_p920_929,925,925,941,subentry,yürüŋ haitse,¹yürüŋ,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+96,ou_m_5d8166dae81f,end_p920_929,920,920,936,redirect_main,yumkı,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+97,ou_s_8b2317ffe850,end_p920_929,927,927,943,subentry,yüz ülüšintän bir ülüš,¹yüz,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+98,ou_m_7af37984ae09,end_p920_929,929,929,945,redirect_main,žum,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,YES,PENDING,NONE
+99,ou_m_542fecb60ad6,end_p920_929,924,924,940,redirect_main,yüntür-,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+100,ou_s_6f52b2a8f22e,end_p920_929,925,925,941,subentry,yürüŋ kümüš,¹yürüŋ,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+101,ou_s_c4e72a029311,end_p920_929,921,921,937,subentry,yurtla- kon-,yurtla-,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+102,ou_s_5faf7c01b722,end_p920_929,921,921,937,subentry,yunt sürügi,yunt,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+103,ou_s_aafd89a22e03,end_p920_929,928,928,944,subentry,z ušik,z,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+104,ou_m_3fa3a77ee462,end_p920_929,921,921,937,main,yuŋlag,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+105,ou_s_fcaca8b36134,end_p920_929,927,927,943,subentry,yüz miŋ kata,¹yüz,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+106,ou_m_144b426d3806,end_p920_929,925,925,941,main,Yürük Tümän,,1,0,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+107,ou_m_017c9143550e,end_p920_929,921,921,937,redirect_main,yuŋlug,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE
+108,ou_m_2a8d4f70d6ca,end_p920_929,921,921,937,redirect_main,yupar,,0,1,"display_form,homograph,parent_id,printed_page,pdf_page,senses,etymology,references",PASS,NO,PENDING,NONE

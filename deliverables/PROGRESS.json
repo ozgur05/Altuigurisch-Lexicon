@@ -1,0 +1,44 @@
+{
+  "project": "Uyghur Lexicon (Old Uyghur Dictionary — Wilkens 2021)",
+  "updated_utc": "2026-12-30T11:30:00Z",
+  "status": "completed",
+  "checkpoints": [
+    {
+      "stage": "1_source_acquisition_and_verification",
+      "status": "done",
+      "verified_pages": 929,
+      "pdf_sha256": "4f61ac8db2a7cd5a60f3b454b0524b1c598de6e6e9681008576f84087e383c94"
+    },
+    {
+      "stage": "2_extraction_structuring_and_sqlite_indexing",
+      "status": "done",
+      "entries": 49592,
+      "broken_chars_ufffd": 0,
+      "db_sha256": "c350b93ad1f1d33b9b099c36a953b186863cbe5b23f0bc1aa845d18b4a51d2bc",
+      "stratified_audit_sample": 108,
+      "visually_verified_records": 29
+    },
+    {
+      "stage": "3_android_app_implementation",
+      "status": "done",
+      "offline_only": true,
+      "internet_permission": false,
+      "separate_user_room_db": "user_data.db",
+      "ui_languages": ["fa (RTL default)", "tr (LTR)"]
+    },
+    {
+      "stage": "4_automated_acceptance_tests_A_to_F",
+      "status": "done",
+      "tests_passed": 15,
+      "tests_failed": 0
+    },
+    {
+      "stage": "5_apk_packaging_and_deliverables",
+      "status": "done",
+      "apk": "deliverables/UyghurLexicon-1.0.0-debug-test.apk",
+      "apk_sha256": "78c09e3ec2ef5eeb917fc599270f26b3ca90bf98dd028221811b929bcaf94c92",
+      "signing": "debug-test",
+      "on_device_android16_tests_run": false
+    }
+  ]
+}

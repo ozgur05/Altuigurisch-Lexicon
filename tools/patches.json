@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Replayable scholarly and extraction corrections applied between Layer 1 (raw extraction) and Layer 2 (structured lexicon). Each patch records source location, original text, replacement, reason, and review status.",
+  "patches": []
+}

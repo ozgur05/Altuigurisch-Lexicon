@@ -1,0 +1,86 @@
+[
+  {
+    "symbol": "<",
+    "explanation": "direkt entlehnt",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "<<",
+    "explanation": "indirekt entlehnt",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "( )",
+    "explanation": "Defektivschreibung liegt im Manuskript vor",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "< >",
+    "explanation": "Ergänzung von nicht geschriebenen Graphemen, die nicht als einfache Defektivschreibungen behandelt werden können",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "[ ]",
+    "explanation": "im Manuskript verlorene Grapheme",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "{ }",
+    "explanation": "in den Editionen getilgte Grapheme",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "*",
+    "explanation": "emendierte Form (fehlerhaft in der Quelle oder manchmal auch in den Editionen angesetzte, emendierte Form, die aber fehlerhaft sein kann); bei Sanskrit-Begriffen und aus dem Chin. entlehnten Lexemen: nicht belegter Terminus, der aus der altuigurischen Form nur erschlossen wurde",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "~",
+    "explanation": "alternative Form, alternative Lesung; bei Daten: ungefähre Daten",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "→",
+    "explanation": "siehe unter dem Lemma",
+    "roman_page": "VIII",
+    "pdf_page": 14
+  },
+  {
+    "symbol": "†",
+    "explanation": "fehlerhafte Lesung oder Schreibung bzw. obsolete Transkription; mit einem Datum: Sterbedatum einer Person",
+    "roman_page": "IX",
+    "pdf_page": 15
+  },
+  {
+    "symbol": "#",
+    "explanation": "(leicht) abweichendes Äquivalent",
+    "roman_page": "IX",
+    "pdf_page": 15
+  },
+  {
+    "symbol": "°xxx",
+    "explanation": "Lexem am Ende eines Kompositums; Silbe am Ende eines Lexems (z. B. bei Lehnwörtern aus dem Chin., bei denen nur die Etymologie einer Silbe bestimmt werden kann)",
+    "roman_page": "IX",
+    "pdf_page": 15
+  },
+  {
+    "symbol": "xxx°",
+    "explanation": "Lexem am Beginn eines Kompositums; Silbe am Beginn eines Lexems (z. B. bei Lehnwörtern aus dem Chin., bei denen nur die Etymologie einer Silbe bestimmt werden kann)",
+    "roman_page": "IX",
+    "pdf_page": 15
+  },
+  {
+    "symbol": "(?)",
+    "explanation": "unsichere Bedeutung(en) bzw. unsichere Etymologie(n)",
+    "roman_page": "IX",
+    "pdf_page": 15
+  }
+]

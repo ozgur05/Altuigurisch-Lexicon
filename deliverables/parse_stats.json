@@ -1,0 +1,34 @@
+{
+  "total_entries": 49592,
+  "entry_types": {
+    "main": 20666,
+    "subentry": 19339,
+    "redirect_subentry": 382,
+    "redirect_main": 9205
+  },
+  "main_entries_total": 29871,
+  "subentries_total": 19721,
+  "redirects_total": 9587,
+  "total_senses": 45796,
+  "total_variants": 1285,
+  "total_references": 13936,
+  "reference_resolution": {
+    "resolved": 12984,
+    "ambiguous": 219,
+    "unresolved": 730,
+    "cyclic": 3
+  },
+  "total_source_spans": 49863,
+  "cross_page_entries": 134,
+  "layout_anomalies": 2,
+  "review_queue_items": 336,
+  "distinct_records_needing_review": 328,
+  "review_issue_breakdown": {
+    "unbalanced_parens": 31,
+    "ambiguous_semicolon_in_multi_pair": 43,
+    "no_parallel_bar_delimiter": 42,
+    "uncertain_multi_pair_boundary": 5,
+    "redirect_unresolved": 213,
+    "redirect_cyclic": 2
+  }
+}
